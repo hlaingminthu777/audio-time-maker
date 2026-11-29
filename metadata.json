@@ -1,0 +1,6 @@
+{
+  "name": "Audio Time Marker",
+  "description": "Offline-capable educational tool for marking audio segment start and end times and exporting exact TSV, CSV, or XLSX files.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
